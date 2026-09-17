@@ -1,25 +1,29 @@
 ﻿# 🩺 3D Human Anatomy Explorer
 
 <p align="center">
+  <a href="https://3-d-anatomy-explorer.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_App-00D1B2?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white" />
   <img src="https://img.shields.io/badge/React%20Three%20Fiber-111111?style=for-the-badge&logo=three.js&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
   <img src="https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge" />
 </p>
 
 An interactive, high-performance **3D Human Anatomy Explorer** built using **React, Three.js, and React Three Fiber (@react-three/drei)**. This web application enables medical students, educators, and curious learners to visualize, rotate, zoom, and inspect human organs and anatomical structures in full 3D.
+
+👉 **Live Demo:** [https://3-d-anatomy-explorer.vercel.app](https://3-d-anatomy-explorer.vercel.app)
 
 ---
 
 ## 🌟 Key Features
 
 - 🧬 **Interactive 3D Viewport:** 360-degree rotation, zoom in/out, and real-time pan controls using OrbitControls.
-- 🫀 **Organ & System Breakdown:** Inspect individual biological structures, heart, and anatomical models.
+- 🫀 **Organ & System Breakdown:** Inspect individual biological structures, heart, lungs, and brain.
 - ⚡ **High-Performance 60 FPS Rendering:** Optimized Three.js / WebGL rendering loop with Framer Motion UI animations.
 - 📱 **Fully Responsive UI:** Works seamlessly across desktops, tablets, and mobile devices.
-- 💡 **Dynamic Lighting & Shaders:** Realistic materials, depth shadows, and realistic mesh lighting.
+- 💡 **Dynamic Lighting & Modes:** X-Ray mode, quiz mode, realistic materials, depth shadows, and realistic mesh lighting.
 
 ---
 
